@@ -1,0 +1,47 @@
+<odoo>
+    <record id="view_equipment_tree" model="ir.ui.view">
+        <field name="name">maintenance.equipment.tree.ai</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="machine_type"/>
+                <field name="air_temperature"/>
+                <field name="process_temperature"/>
+                <field name="torque"/>
+                <field name="rotational_speed"/>
+                <field name="tool_wear"/>
+                <field name="machine_failure"/>
+                        
+            </tree>
+        </field>
+    </record>
+
+
+    <record id="view_equipment_form_ai" model="ir.ui.view">
+        <field name="name">maintenance.equipment.form.ai</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <form string="Maintenance Equipment">
+                <sheet>
+                    <group string="Sensor Data">
+                        <field name="machine_type"/>
+                        <field name="air_temperature"/>
+                        <field name="process_temperature"/>
+                        <field name="torque"/>
+                        <field name="rotational_speed"/>
+                        <field name="tool_wear"/>
+                        <field name="machine_failure"/>
+                        
+                    </group>
+                    <group string="AI Analysis">
+                        <field name="ai_failure_risk"/>
+                        <button name="classify_equipment"
+                                string="AI ile Risk Hesapla"
+                                type="object"
+                                class="btn-primary"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

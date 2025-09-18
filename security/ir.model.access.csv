@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_maintenance_equipment,access_maintenance_equipment,model_maintenance_equipment,,1,1,1,1
+
+
+
+

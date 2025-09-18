@@ -1,0 +1,17 @@
+<odoo>
+    <!-- Menü kökü -->
+    <menuitem id="menu_ai_apps_root" name="Momentx AI Apps"/>
+
+    <!-- Action -->
+    <record id="ai_apps_action_maintenance" model="ir.actions.act_window">
+        <field name="name">Bakım</field>
+        <field name="res_model">maintenance.equipment</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menü -->
+    <menuitem id="menu_maintenance"
+              name="Bakım"
+              parent="menu_ai_apps_root"
+              action="ai_apps_action_maintenance"/>
+</odoo>
